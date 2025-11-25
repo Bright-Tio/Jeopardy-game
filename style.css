@@ -1,0 +1,133 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background: radial-gradient(circle at top, #1c3b70, #050816);
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+}
+
+#game-container {
+  max-width: 1200px;
+  margin: 20px auto;
+  text-align: center;
+}
+
+h1 {
+  color: #d4af37;
+  margin-bottom: 5px;
+}
+
+h2 {
+  margin-top: 0;
+  color: #f0f0f0;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 6px;
+  margin-top: 15px;
+}
+
+.cell {
+  border: 2px solid #ffffff55;
+  padding: 8px;
+  min-height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  background: #123;
+  text-align: center;
+}
+
+.category {
+  background: #0b2347;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.value {
+  background: #134b88;
+  font-size: 20px;
+}
+
+.value.used {
+  background: #07213d;
+  color: #555;
+  cursor: default;
+}
+
+#modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background: #081425;
+  border: 2px solid #d4af37;
+  padding: 20px;
+  max-width: 800px;
+  width: 90%;
+}
+
+button {
+  padding: 8px 16px;
+  margin: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: #d4af37;
+  color: #000;
+}
+
+.btn-secondary {
+  background: #123;
+  color: #fff;
+}
+
+#teams {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.team {
+  background: #0b2347;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+.team input {
+  width: 60px;
+}
+
+#timer-display {
+  font-size: 32px;
+  margin-top: 10px;
+  color: #d4af37;
+}
+
+#mode-indicator {
+  margin-top: 10px;
+  font-style: italic;
+  color: #ccc;
+}
+
+#controls {
+  margin-top: 10px;
+}

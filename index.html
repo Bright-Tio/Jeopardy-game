@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jeopardy – Know God and the Devil Correctly</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="game-container">
+    <h1>JEOPARDY</h1>
+    <h2>Know God and the Devil Correctly</h2>
+    <div id="mode-indicator">Normal Mode</div>
+
+    <div id="teams">
+      <div class="team">Team 1: <input type="number" id="t1" value="0" /></div>
+      <div class="team">Team 2: <input type="number" id="t2" value="0" /></div>
+      <div class="team">Team 3: <input type="number" id="t3" value="0" /></div>
+    </div>
+
+    <div id="controls">
+      <button class="btn-secondary" onclick="startDailyDouble()">🎯 Daily Double</button>
+      <button class="btn-secondary" onclick="enterFinalMode()">🏁 Final Jeopardy</button>
+    </div>
+
+    <div id="timer-display"></div>
+
+    <div class="board" id="board"></div>
+  </div>
+
+  <div id="modal">
+    <div class="modal-content">
+      <div id="modal-body"></div>
+      <div id="modal-buttons"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
